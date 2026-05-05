@@ -116,7 +116,7 @@ SpellsList["veil of sand"] = {
 
 	This name will also be used to recognize what is typed into the spell name field if the 'regExpSearch' attribute is not present.
 */
-	nameShort : "VoS",
+	nameShort : "Veil of Sand",
 /*	nameShort // OPTIONAL //
 	TYPE:	string
 	USE:	name of the spell that fits in the spell name field
