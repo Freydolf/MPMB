@@ -447,7 +447,7 @@ SpellsList["veil of sand"] = {
 	//		["Column 1 entry II", "Column 2 entry II", "Column 3 entry II"], // Table row 2
 	//	],
 	//	">>Header Paragraph<<. This paragraph will be preceded by a line break and three spaces. The text 'Header Paragraph' will be rendered with unicode as being bold and italic.",
-	],
+	//],
 /*	descriptionFull // OPTIONAL //
 	TYPE:	array or string
 	USE:	description of the spell as it appears in its source
@@ -826,5 +826,4 @@ SpellsList["veil of sand"] = {
 		that doesn't match the preferred group, but does match this first group that should be skipped,
 		the function is still going to add the damage to the first group, effectively ignoring this attribute.
 	*/
-	},
 }
