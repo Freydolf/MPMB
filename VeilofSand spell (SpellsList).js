@@ -238,7 +238,7 @@ SpellsList["veil of sand"] = {
 		spellSchoolList["NewSc"] = "new school";
 	Be aware that the object name can use capitalization but the entered sting can't.
 */
-	time : "1 min",
+	time : "1 a",
 /*	time // REQUIRED //
 	TYPE:	string
 	USE:	the casting time of the spell as it should appear on the sheet
@@ -255,7 +255,7 @@ SpellsList["veil of sand"] = {
 		min				minute(s)
 		h				hours(s)
 */
-	timeFull : "1 action",
+	timeFull : "1 a",
 /*	timeFull // OPTIONAL //
 	TYPE:	string
 	USE:	the casting time of the spell as should appear in the spell's full description
@@ -271,7 +271,7 @@ SpellsList["veil of sand"] = {
 	In the official spells, this `timeFull` attribute is only used for the spells with a casting time
 	of 1 reaction, as those have extra explanatory text.
 */
-	range : "S:",
+	range : "S",
 /*	range // REQUIRED //
 	TYPE:	string
 	USE:	the range of the spell
@@ -291,7 +291,7 @@ SpellsList["veil of sand"] = {
 	Thus, "30-feet radius" is abbreviated to "30-ft rad".
 	And, "Self (15-ft cone)" is written as "S:15-ft cone".
 */
-	rangeMetric : "S:",
+	rangeMetric : "S",
 /*	range // REQUIRED //
 	TYPE:	string
 	USE:	the range of the spell when using the metric system
@@ -329,7 +329,7 @@ SpellsList["veil of sand"] = {
 
 	This attribute is only used in tooltips and pop-ups, so there are no length constraints.
 */
-	duration : "conc, 1 min",
+	duration : "Conc, 1 min",
 /*	duration // REQUIRED //
 	TYPE:	string
 	USE:	the duration of the spell
